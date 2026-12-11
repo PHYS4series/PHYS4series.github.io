@@ -68,7 +68,7 @@ a:hover {
 }
 
 /* Subtitles */
-.subtitle, .mainsubtitle {
+.subtitle {
     display: block;
     font-size: 0.5em;
     letter-spacing: 0.15em;
@@ -77,9 +77,6 @@ a:hover {
     font-weight: normal;
 }
 
-.mainsubtitle {
-    margin-top: -30px; /* Specific to the homepage giant title */
-}
 
 .subtitle {
     margin-top: 10px; /* Standard subtitle spacing */
