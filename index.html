@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> PHYS4Series </title>
+    <link rel="icon" type="image/png" href="NAVICON.png">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script>
+      window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$']],
+          macros: {
+            ket:    ["\\left|#1\\right\\rangle", 1],
+            bra:    ["\\left\\langle#1\\right|", 1],
+            braket: ["\\left\\langle#1\\middle|#2\\right\\rangle", 2]
+          }
+        }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="nav.js" defer></script>
+    <script src="footer.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>
+            $$ \mathrm{Physics} \ket{4} \mathrm{Series} $$ 
+            <span class="mainsubtitle">
+                University of California, San Diego
+            </span>
+            <div class="orbit-container">
+                <canvas id="orbitCanvas" width="400" height="210"></canvas>
+            </div>
+            <script src="orbit.js" defer></script>
+        </h1>    
+
+        <h2>Welcome</h2>
+        <p>
+            Meet our 4 protagonists: <span style="color:#8a2e4b;">Energy</span>,
+            <span style="color:#948622;">Momentum</span>,
+            <span style="color:#2b774f;">Space</span> &
+            <span style="color:#1b286b;">Time</span>. This website shall provide you accessible aid towards learning physics at the university level at the reach of your electronic device. We display equations using MathJax and animations with Desmos and Python.
+            
+            \begin{equation} 
+                \oint_{\partial\Sigma} \vec{E} \cdot d\vec{r} = - \frac{d}{dt} \iint_\Sigma \vec{B} \cdot d\vec{S}
+            \end{equation}
+        </p>
+
+        <h2>Webbooks</h2>
+
+        <a href="Courses/4A/4a.html" class="course-link">
+            <div class="course" style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <h3>Classical Mechanics</h3>
+                    <span class="subtitle">The Birth of Physics</span>
+                </div>
+                <div style="font-size: 1.5rem; color: #003c88;">$ \ket{4A} $</div>
+            </div>
+        </a>
+
+        <a href="Courses/4B/4b.html" class="course-link">
+            <div class="course">
+                <h3>Vibrations and Waves, Thermodynamics and Statistical Mechanics</h3>
+                <span class="subtitle">Emergent and Collective Behavior</span>
+            </div>
+        </a>
+
+        <a href="Courses/4C/4c.html" class="course-link">
+            <div class="course">
+                <h3>Electricity and Magnetism</h3>
+                <span class="subtitle">The Prototype of Modern Physics</span>
+            </div>
+        </a>
+
+        <a href="Courses/4D/4d.html" class="course-link">
+            <div class="course">
+                <h3>Spacetime and Light</h3>
+                <span class="subtitle">The Geometric Form of Nature</span>
+            </div>
+        </a>
+
+        <a href="Courses/4E/4e.html" class="course-link">
+            <div class="course">
+                <h3>Quantum Physics</h3>
+                <span class="subtitle">Intuition Beyond Perception</span>
+            </div>
+        </a>
+    </div>
+
+    <div id="footer" class="container"></div>
+
+</body>
+</html>
