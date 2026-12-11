@@ -38,13 +38,18 @@ h1 {
 
 .hero-title {
     text-align: center;
-    font-size: clamp(0.1rem, 8vw, 6rem);
+    font-size: clamp(0.1rem, 8vw, 3.5rem);
     line-height: 1.1;
     width: min(95%, 1200px);
     margin: 0 auto;
     white-space: normal;
     overflow-wrap: break-word;
 }
+
+.hero-title mjx-container {
+    font-size: 50% !important;
+}
+
 
 h2 {
     color: #002b5c;
@@ -81,17 +86,14 @@ a:hover {
 /* Subtitles */
 .subtitle {
     display: block;
-    font-size: 0.5em;
+    font-size: 0.25em;
     letter-spacing: 0.15em;
     text-transform: uppercase;
     color: #777;
     font-weight: normal;
-}
-
-
-.subtitle {
     margin-top: 10px; /* Standard subtitle spacing */
 }
+
 
 /* --- Page Container --- */
 .container {
@@ -364,8 +366,9 @@ mjx-container[display="true"] {
     }
 
     h1 {
-        font-size: 1.8rem;
+        font-size: 0.5rem;
     }
+
 
     /* Navbar Mobile */
     .nav-container {
