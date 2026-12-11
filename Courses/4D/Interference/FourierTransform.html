@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Uniform Circular Motion - PHYS4Series</title>
+    
+    <!-- Favicon (Goes up 3 folders to the root) -->
+    <link rel="icon" type="image/png" href="../../../NAVICON.png">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    
+    <!-- MathJax -->
+    <script>
+      window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$']],
+          macros: {
+            ket:    ["\\left|#1\\right\\rangle", 1],
+            bra:    ["\\left\\langle#1\\right|", 1],
+            braket: ["\\left\\langle#1\\middle|#2\\right\\rangle", 2]
+          }
+        }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    
+    <!-- Global Styles & Scripts (Goes up 3 folders to the root) -->
+    <link rel="stylesheet" href="../../../style.css">
+    <script src="../../../nav.js" defer></script>
+    <script src="../../../footer.js" defer></script>
+    
+    <!-- 4D Specific Sidebar Script (Goes up 1 folder to the 4D directory) -->
+    <script src="../nav4D.js" defer></script> 
+
+</head>
+
+<body>
+    <!-- The Global Top Nav gets injected here by nav.js -->
+
+    <!-- The Layout Wrapper for Sidebar + Content -->
+    <div class="course-layout">
+        
+        <!-- The Sidebar where nav4D.js injects the Chapter links -->
+        <aside id="course-sidebar" class="sidebar"></aside>
+
+        <!-- The Main Content Area -->
+        <main class="course-content container">
+            
+            <!-- Standardized Page Header -->
+            <h1>
+                The Fourier Transform in Practice
+                <span class="subtitle">Interference</span>
+            </h1>
+
+            <!-- Example of a Content Section -->
+            <h2>Introduction</h2>
+            
+            <p>
+                Here is an example of an inline equation: $v = \frac{dx}{dt}$. 
+                And here is a block equation:
+            </p>
+
+            <div>
+                \begin{equation}
+                    x(t) = x_0 + v_0 t + \frac{1}{2} a t^2
+                \end{equation}
+            </div>
+
+            <!-- Example of a sub-section -->
+            <h2>Key Concepts</h2>
+            <p>
+                More content...
+            </p>
+
+        </main>
+    </div>
+
+    <!-- The Footer gets injected here by footer.js -->
+    <div id="footer" class="container"></div>
+</body>
+</html>
