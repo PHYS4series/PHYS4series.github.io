@@ -27,13 +27,23 @@ body {
 
 /* --- Typography --- */
 h1 {
-    font-size: clamp(1rem, 8vw, 2rem);
+    font-size: clamp(0.1rem, 8vw, 2rem);
     text-align: center;
     color: #002b5c;
     margin-top: 0;
     margin-bottom: 40px;
     line-height: 1.15;
     padding-bottom: 20px;
+}
+
+.hero-title {
+    text-align: center;
+    font-size: clamp(0.1rem, 8vw, 6rem);
+    line-height: 1.1;
+    width: min(95%, 1200px);
+    margin: 0 auto;
+    white-space: normal;
+    overflow-wrap: break-word;
 }
 
 h2 {
