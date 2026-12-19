@@ -2,7 +2,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const sidebarContainer = document.querySelector("#course-sidebar");
     if (!sidebarContainer) return;
 
-    // Find the script tag for nav4A.js to determine path back to the 4D folder
+    // Find the script tag for nav4D.js to determine path back to the 4D folder
     const scriptTag = document.querySelector('script[src$="nav4D.js"]');
     const scriptSrc = scriptTag ? scriptTag.getAttribute('src') : 'nav4D.js';
     
