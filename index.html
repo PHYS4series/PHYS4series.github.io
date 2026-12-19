@@ -1,10 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> PHYS4Series </title>
+    <title>PHYS4Series</title>
     <link rel="icon" type="image/png" href="NAVICON.png">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
@@ -30,75 +29,96 @@
 </head>
 <body>
     <div class="container">
-        <h1 class="hero-title">
-            $ \mathrm{Physics} \ket{4} \mathrm{Series} $
-            <span class="subtitle">
+        <header>
+            <h1 class="hero-title">
+                $ \mathrm{Physics} \ket{4} \mathrm{Series} $
+            </h1>
+            <span class="subtitle" style="text-align: center; margin-bottom: 10px;">
                 University of California, San Diego
             </span>
             <div class="orbit-container">
                 <canvas id="orbitCanvas" width="400" height="210"></canvas>
             </div>
             <script src="orbit.js" defer></script>
-        </h1>    
+        </header>
 
         <h2>Welcome</h2>
         <p>
             Meet our 4 protagonists: <span style="color:#8a2e4b;">Energy</span>,
             <span style="color:#948622;">Momentum</span>,
             <span style="color:#2b774f;">Space</span> &
-            <span style="color:#1b286b;">Time</span>. This website shall provide you accessible aid towards learning physics at the university level at the reach of your electronic device. We display equations using MathJax and animations with Desmos and Python.
+            <span style="color:#1b286b;">Time</span>. This website shall provide you accessible aid towards learning physics at the university level at the reach of your electronic device. We display equations using MathJax:
             
             \begin{equation} 
-                \oint_{\partial\Sigma} \vec{E} \cdot d\vec{r} = - \frac{d}{dt} \iint_\Sigma \vec{B} \cdot d\vec{S}
+                \oint_{\partial \Sigma} \vec{B} \cdot d\vec{r} = \mu_0 \iint_\Sigma \vec{J} \cdot d\vec{S} + \mu_0 \varepsilon_0 \frac{d}{dt} \iint_\Sigma \vec{E} \cdot d\vec{S}
             \end{equation}
+
+            and animations with Desmos and Python.
         </p>
 
+        <div style="display: flex; justify-content: center; margin: 20px 0;">
+            <iframe 
+                src="https://www.desmos.com/calculator/0kpm31b9jh?embed" 
+                width="500" 
+                height="500" 
+                style="border: 1px solid #ccc; max-width: 100%;" 
+                frameborder="0">
+            </iframe>
+        </div>
+        
         <h2>Webbooks</h2>
 
         <a href="Courses/4A/4a.html" class="course-link">
-            <div class="course" style="display: flex; justify-content: space-between; align-items: center;">
+            <div class="course course-with-ket">
                 <div>
                     <h3>Classical Mechanics</h3>
                     <span class="subtitle">The Birth of Physics</span>
                 </div>
-                <div style="font-size: 1.5rem; color: #003c88;">$ \ket{4A} $</div>
+                <div class="course-ket">$ \ket{4A} $</div>
             </div>
         </a>
 
         <a href="Courses/4B/4b.html" class="course-link">
-            <div class="course" style="display: flex; justify-content: space-between; align-items: center;">
+            <div class="course course-with-ket">
                 <div>
                     <h3>Vibrations and Waves, Thermodynamics and Statistical Mechanics</h3>
                     <span class="subtitle">Emergent and Collective Behavior</span>
                 </div>
-                <div style="font-size: 1.5rem; color: #003c88;">$ \ket{4B} $</div>
+                <div class="course-ket">$ \ket{4B} $</div>
             </div>
         </a>
 
-
         <a href="Courses/4C/4c.html" class="course-link">
-            <div class="course">
-                <h3>Electricity and Magnetism</h3>
-                <span class="subtitle">The Prototype of Modern Physics</span>
+            <div class="course course-with-ket">
+                <div>
+                    <h3>Electricity and Magnetism</h3>
+                    <span class="subtitle">The Prototype of Modern Physics</span>
+                </div>
+                <div class="course-ket">$ \ket{4C} $</div>
             </div>
         </a>
 
         <a href="Courses/4D/4d.html" class="course-link">
-            <div class="course">
-                <h3>Spacetime and Light</h3>
-                <span class="subtitle">The Geometric Form of Nature</span>
+            <div class="course course-with-ket">
+                <div>
+                    <h3>Spacetime and Light</h3>
+                    <span class="subtitle">The Geometric Form of Nature</span>
+                </div>
+                <div class="course-ket">$ \ket{4D} $</div>
             </div>
         </a>
 
         <a href="Courses/4E/4e.html" class="course-link">
-            <div class="course">
-                <h3>Quantum Physics</h3>
-                <span class="subtitle">Intuition Beyond Perception</span>
+            <div class="course course-with-ket">
+                <div>
+                    <h3>Quantum Physics</h3>
+                    <span class="subtitle">Intuition Beyond Perception</span>
+                </div>
+                <div class="course-ket">$ \ket{4E} $</div>
             </div>
         </a>
     </div>
 
     <div id="footer" class="container"></div>
-
 </body>
 </html>

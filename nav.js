@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const navHTML = `
         <nav class="navbar">
             <div class="nav-container">
-                <a href="${root}index.html" class="logo">Homepage</a>
+                <a href="${root}index.html" class="logo">Physics  $\\ket{4} $  Series</a>
                 <ul class="nav-links">
                     <li><a href="${root}Courses/4A/4a.html">$ \\ket{4A} $</a></li>
                     <li><a href="${root}Courses/4B/4b.html">$ \\ket{4B} $</a></li>
