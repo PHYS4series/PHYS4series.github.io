@@ -25,6 +25,12 @@ document.addEventListener("DOMContentLoaded", () => {
             <!-- Chapter Kinematics -->
             <li class="sidebar-category">Kinematics</li>
             <ul class="sidebar-sublinks">
+                <li><a href="${basePath}Kinematics/DescriptorsOfMotion.html">Descriptors of Motion</a></li>
+            </ul>
+            <ul class="sidebar-sublinks">
+                <li><a href="${basePath}Kinematics/UniformMotion.html">The Uniform Acceleration Equations</a></li>
+            </ul>
+            <ul class="sidebar-sublinks">
                 <li><a href="${basePath}Kinematics/CircularMotion.html">Uniform Circular Motion</a></li>
             </ul>
         </ul>

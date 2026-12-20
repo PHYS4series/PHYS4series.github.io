@@ -57,14 +57,24 @@
             <h2>Introduction</h2>
             
             <p>
-                Here is an example of an inline equation: $v = \frac{dx}{dt}$. 
-                And here is a block equation:
+                Suppose an object rotates on the x,y plane at fixed radius $R$ and angular frequency $\omega$.
             </p>
 
             <div>
                 \begin{equation}
-                    x(t) = x_0 + v_0 t + \frac{1}{2} a t^2
+                \vec{r}(t) = R
+                    \begin{bmatrix}
+                        \cos(\omega t) \\
+                        \sin(\omega t)
+                    \end{bmatrix}
                 \end{equation}
+            </div>
+
+            <div style="display: flex; justify-content: center; margin: 20px 0;">
+                <iframe src="https://www.desmos.com/calculator/s0hvmwrsdo?embed" width="500" 
+                height="500" 
+                style="border: 1px solid #ccc; max-width: 100%;" 
+                frameborder="0"></iframe>
             </div>
 
             <!-- Example of a sub-section -->
